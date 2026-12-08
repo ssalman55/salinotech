@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact · Salinotech</title>
+    <meta name="description" content="Write to Salinotech about a mobile app, a SaaS platform, or a business system." />
+    <link rel="canonical" href="https://salinotech.com/contact/" />
+    <meta property="og:title" content="Contact · Salinotech" />
+    <meta property="og:description" content="Start a project with Salinotech." />
+    <meta property="og:image" content="https://salinotech.com/assets/salinotech-hero.jpg" />
+    <meta name="theme-color" content="#f4f0e8" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Figtree:wght@400..700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/site.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="../index.html">
+        <img src="../assets/mark.svg" alt="" width="36" height="36" />
+        Salinotech
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav">
+        <a href="../work/">Work</a>
+        <a href="../kept/">Kept</a>
+        <a href="../studio/">Studio</a>
+        <a href="../contact/" aria-current="page">Contact</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="page-hero">
+        <div class="wrap">
+          <p class="kicker">Contact</p>
+          <h1>Start with the product.</h1>
+          <p class="lede">Tell us what it is for, who opens it, and where you are in the work. We read every note. The form opens your email app, addressed to the studio.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap split">
+          <form id="contact-form" class="form">
+            <label>
+              Name
+              <input name="name" type="text" autocomplete="name" required />
+            </label>
+            <label>
+              Email
+              <input name="email" type="email" autocomplete="email" required />
+            </label>
+            <label>
+              What are you building?
+              <select name="kind" required>
+                <option value="Mobile application">Mobile application</option>
+                <option value="SaaS platform">SaaS platform</option>
+                <option value="Business system">Business system</option>
+                <option value="Kept">Kept</option>
+                <option value="Something else">Something else</option>
+              </select>
+            </label>
+            <label>
+              The note
+              <textarea name="message" required placeholder="Who it is for, and what the first version has to do."></textarea>
+            </label>
+            <button class="btn" type="submit">Send the note</button>
+            <p id="form-note" class="form-note" hidden></p>
+          </form>
+          <div>
+            <p class="kicker">Direct</p>
+            <h2>hello@salinotech.com</h2>
+            <p>For Kept, you can also use the support page. We work with teams remotely.</p>
+            <div class="actions">
+              <a class="btn ghost" href="mailto:hello@salinotech.com">Email the studio</a>
+              <a class="btn ghost" href="../kept/support/">Kept support</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a class="brand" href="../index.html">
+            <img src="../assets/mark-light.svg" alt="" width="36" height="36" />
+            Salinotech
+          </a>
+          <p>A studio for mobile apps, SaaS platforms, and business software.</p>
+        </div>
+        <div>
+          <p class="footer-label">Visit</p>
+          <a href="../work/">Work</a>
+          <a href="../kept/">Kept</a>
+          <a href="../studio/">Studio</a>
+          <a href="../contact/">Contact</a>
+        </div>
+        <div>
+          <p class="footer-label">Kept</p>
+          <a href="../kept/privacy/">Privacy</a>
+          <a href="../kept/support/">Support</a>
+        </div>
+        <div>
+          <p class="footer-label">Write</p>
+          <a href="mailto:hello@salinotech.com">hello@salinotech.com</a>
+        </div>
+      </div>
+      <div class="wrap footer-base">
+        <p>© <span id="year">2026</span> Salinotech</p>
+        <p>salinotech.com</p>
+      </div>
+    </footer>
+    <script src="../js/site.js"></script>
+  </body>
+</html>

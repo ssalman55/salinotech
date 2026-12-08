@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: salinotech
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: .
+    domains:
+      - salinotech.com
+      - www.salinotech.com
