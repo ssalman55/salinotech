@@ -365,12 +365,12 @@ h3 {
 }
 
 .product p {
-  margin: 0;
+  margin: 0 0 1.4rem;
   color: var(--ink-soft);
 }
 
 .product .btn {
-  margin-top: 1.4rem;
+  margin-top: auto;
 }
 
 .practices {
