@@ -36,11 +36,11 @@ if (form) {
     const kind = String(data.get("kind") || "").trim();
     const message = String(data.get("message") || "").trim();
     const body = `Name: ${name}\nEmail: ${email}\nProject: ${kind}\n\n${message}`;
-    window.location.href = `mailto:hello@salinotech.com?subject=${encodeURIComponent("A project for Salinotech")}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:support@salinotech.com?subject=${encodeURIComponent("A project for Salinotech")}&body=${encodeURIComponent(body)}`;
     const note = document.getElementById("form-note");
     if (note) {
       note.hidden = false;
-      note.textContent = "Your email app should open with this message. If it does not, write to hello@salinotech.com.";
+      note.textContent = "Your email app should open with this message. If it does not, write to support@salinotech.com.";
     }
   });
 }
